@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "14.12.2026",
+  "lastUpdate": "15.12.2026",
   "dams": [
     {
       "id": "2",
@@ -18,8 +18,8 @@
       "remarks": "",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "972.40",
+          "date": "15.12.2026",
+          "waterLevel": "972.4",
           "liveStorage": "8.78",
           "storagePercentage": "28.19",
           "spillwayRelease": ""
@@ -43,10 +43,10 @@
       "remarks": "All gates are in closed condition",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "186.65",
-          "liveStorage": "0.43",
-          "storagePercentage": "37.07",
+          "date": "15.12.2026",
+          "waterLevel": "187.05",
+          "liveStorage": "0.47",
+          "storagePercentage": "40.69",
           "spillwayRelease": ""
         }
       ]
@@ -68,7 +68,7 @@
       "remarks": "Sluice discharge =0.00MCM",
       "data": [
         {
-          "date": "14.12.2026",
+          "date": "15.12.2026",
           "waterLevel": "1583.70",
           "liveStorage": "19.84",
           "storagePercentage": "36.22",
@@ -93,10 +93,10 @@
       "remarks": "(Sluice gate fully closed @ 4.00 pm on 05.06.'26)",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "1203.19",
-          "liveStorage": "33.07",
-          "storagePercentage": "66.37",
+          "date": "15.12.2026",
+          "waterLevel": "1203.20",
+          "liveStorage": "33.10",
+          "storagePercentage": "66.43",
           "spillwayRelease": ""
         }
       ]
@@ -118,10 +118,10 @@
       "remarks": "All radial gates are in closed position",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "704.70",
-          "liveStorage": "39.73",
-          "storagePercentage": "83.81",
+          "date": "15.12.2026",
+          "waterLevel": "704.60",
+          "liveStorage": "39.49",
+          "storagePercentage": "83.32",
           "spillwayRelease": ""
         }
       ]
@@ -143,10 +143,10 @@
       "remarks": "Sluice discharge = 0.00 MCM. Gate No.2,3 &4- 10 cm opened",
       "data": [
         {
-          "date": "14.12.2026",
+          "date": "15.12.2026",
           "waterLevel": "1757.45",
           "liveStorage": "6.52",
-          "storagePercentage": "8516.00",
+          "storagePercentage": "85.16",
           "spillwayRelease": "1.02"
         }
       ]
@@ -168,10 +168,10 @@
       "remarks": "Gate No. 1 to 5-closed",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "453.90",
-          "liveStorage": "4.76",
-          "storagePercentage": "74.03",
+          "date": "15.12.2026",
+          "waterLevel": "453.60",
+          "liveStorage": "4.57",
+          "storagePercentage": "71.07",
           "spillwayRelease": ""
         }
       ]
@@ -193,7 +193,7 @@
       "remarks": "All gates are in closed position.",
       "data": [
         {
-          "date": "14.12.2026",
+          "date": "15.12.2026",
           "waterLevel": "747.00",
           "liveStorage": "0.71",
           "storagePercentage": "13.47",
@@ -218,10 +218,10 @@
       "remarks": "All spillway gates are in closed position",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "249.10",
-          "liveStorage": "2.94",
-          "storagePercentage": "64.59",
+          "date": "15.12.2026",
+          "waterLevel": "249.20",
+          "liveStorage": "2.98",
+          "storagePercentage": "65.45",
           "spillwayRelease": ""
         }
       ]
@@ -243,7 +243,7 @@
       "remarks": "All gates are in closed position.",
       "data": [
         {
-          "date": "14.12.2026",
+          "date": "15.12.2026",
           "waterLevel": "819.60",
           "liveStorage": "0.16",
           "storagePercentage": "21.28",
@@ -268,10 +268,10 @@
       "remarks": "All gates are in closed position",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "158.06",
-          "liveStorage": "706.62",
-          "storagePercentage": "69.43",
+          "date": "15.12.2026",
+          "waterLevel": "158.01",
+          "liveStorage": "705.27",
+          "storagePercentage": "69.29",
           "spillwayRelease": ""
         }
       ]
@@ -293,10 +293,10 @@
       "remarks": "",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "2654.20",
-          "liveStorage": "125.55",
-          "storagePercentage": "84.21",
+          "date": "15.12.2026",
+          "waterLevel": "2653.90",
+          "liveStorage": "124.80",
+          "storagePercentage": "83.71",
           "spillwayRelease": ""
         }
       ]
@@ -318,10 +318,10 @@
       "remarks": "All crest gates and Sluice gates are in closed condition.",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "413.65",
-          "liveStorage": "7.42",
-          "storagePercentage": "24.49",
+          "date": "15.12.2026",
+          "waterLevel": "413.70",
+          "liveStorage": "7.50",
+          "storagePercentage": "24.75",
           "spillwayRelease": ""
         }
       ]
@@ -333,21 +333,21 @@
       "district": "Kozhikkode",
       "MWL": "758.04",
       "FRL": "758.04",
-      "liveStorageAtFRL": "33.98",
+      "liveStorageAtFRL": "757.50",
       "ruleLevel": "",
-      "blueLevel": "755.50",
-      "orangeLevel": "756.50",
-      "redLevel": "757.50",
+      "blueLevel": "",
+      "orangeLevel": "755.50",
+      "redLevel": "756.50",
       "latitude": 11.551,
       "longitude": 75.925,
       "remarks": "All spillway gates are in closed position",
       "data": [
         {
-          "date": "14.12.2026",
-          "waterLevel": "755.63",
-          "liveStorage": "27.96",
-          "storagePercentage": "82.29",
-          "spillwayRelease": ""
+          "date": "15.12.2026",
+          "waterLevel": "755.42",
+          "liveStorage": "33.98",
+          "storagePercentage": "27.43",
+          "spillwayRelease": "80.72"
         }
       ]
     },
@@ -368,7 +368,7 @@
       "remarks": "Control shaft gate (Tunnel) fully closed on 09/12/2026 at 5.30pm.",
       "data": [
         {
-          "date": "14.12.2026",
+          "date": "15.12.2026",
           "waterLevel": "770.60",
           "liveStorage": "141.75",
           "storagePercentage": "70.52",
@@ -377,6 +377,6 @@
       ]
     }
   ],
-  "sourceUrl": "https://sdma.kerala.gov.in/wp-content/uploads/2026/12/KSEB-SITE-12.pdf",
-  "scraped_at": "2026-12-14T23:49:56.513853+05:30"
+  "sourceUrl": "https://sdma.kerala.gov.in/wp-content/uploads/2026/12/KSEB-SITE-13.pdf",
+  "scraped_at": "2026-12-15T20:42:17.241939+05:30"
 }
