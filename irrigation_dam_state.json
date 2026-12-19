@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "18.12.2026",
+  "lastUpdate": "19.12.2026",
   "reservoirs": [
     {
       "id": "1",
@@ -15,7 +15,7 @@
       "remarks": "Outflow for drinking water.",
       "data": [
         {
-          "date": "18.12.2026",
+          "date": "19.12.2026",
           "waterLevel": "84.49",
           "grossStorage": "97.35",
           "todayStorage": "95.09",
@@ -38,12 +38,12 @@
       "remarks": "Outflow for power generation.",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "108.85",
+          "date": "19.12.2026",
+          "waterLevel": "108.84",
           "grossStorage": "504.92",
-          "todayStorage": "357.00",
+          "todayStorage": "356.80",
           "storagePercentage": "70",
-          "outflow": "3.41"
+          "outflow": "3.47"
         }
       ]
     },
@@ -58,15 +58,15 @@
       "redLevel": "",
       "latitude": 9.3372,
       "longitude": 76.9328,
-      "remarks": "1/5 shutters opened @1cm, Head sluice opened @98cm.",
+      "remarks": "1/5 shutters opened @ 1 cm, Head sluice opened @ 134 cm.",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "33.40",
+          "date": "19.12.2026",
+          "waterLevel": "32.90",
           "grossStorage": "8.80",
-          "todayStorage": "8.42",
-          "storagePercentage": "76",
-          "outflow": "14.12"
+          "todayStorage": "8.29",
+          "storagePercentage": "68",
+          "outflow": "16.43"
         }
       ]
     },
@@ -81,15 +81,15 @@
       "redLevel": "41.30",
       "latitude": 9.7194,
       "longitude": 76.8756,
-      "remarks": "1 R / i 6 v e s r p i s ll l w ui a c y e s o h p u e t n t e e d r o @ p 1 e 0 n c e m d e @ a 1 c 0 h cm, Outflow for Drinking Water, 2/2",
+      "remarks": "1 R / i 6 v e s r p i s ll l w ui a c y e s o h p u e t n t e e d r o @ p e 10 n e c d m @ e a 10 c h cm, Outflow for Drinking Water, 2/2",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "41.80",
+          "date": "19.12.2026",
+          "waterLevel": "41.79",
           "grossStorage": "37.00",
-          "todayStorage": "36.20",
+          "todayStorage": "36.16",
           "storagePercentage": "98",
-          "outflow": "26.52"
+          "outflow": "24.79"
         }
       ]
     },
@@ -104,15 +104,15 @@
       "redLevel": "",
       "latitude": 10.1667,
       "longitude": 76.5833,
-      "remarks": "2/15 shutters opened @15cm each.",
+      "remarks": "2/15 shutters opened @ 15 cm each. 1/15 shutters opened @ 30 cm.",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "34.60",
+          "date": "19.12.2026",
+          "waterLevel": "34.50",
           "grossStorage": "169.79",
           "todayStorage": "",
           "storagePercentage": "",
-          "outflow": "49.97"
+          "outflow": "84.73"
         }
       ]
     },
@@ -130,10 +130,10 @@
       "remarks": "",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "51.98",
+          "date": "19.12.2026",
+          "waterLevel": "51.97",
           "grossStorage": "18.12",
-          "todayStorage": "6.11",
+          "todayStorage": "6.10",
           "storagePercentage": "28",
           "outflow": "0.00"
         }
@@ -153,12 +153,12 @@
       "remarks": "Outflow for Power generation.",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "70.07",
+          "date": "19.12.2026",
+          "waterLevel": "69.75",
           "grossStorage": "151.55",
-          "todayStorage": "105.53",
-          "storagePercentage": "69",
-          "outflow": "24.31"
+          "todayStorage": "103.40",
+          "storagePercentage": "68",
+          "outflow": "24.65"
         }
       ]
     },
@@ -176,11 +176,11 @@
       "remarks": "Outflow for Drinking Water.",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "75.86",
+          "date": "19.12.2026",
+          "waterLevel": "75.80",
           "grossStorage": "94.95",
-          "todayStorage": "54.25",
-          "storagePercentage": "57",
+          "todayStorage": "53.70",
+          "storagePercentage": "56",
           "outflow": "6.47"
         }
       ]
@@ -199,10 +199,10 @@
       "remarks": "operation is done by operating river sluice. Outflow is the Drinking water supply to Thamilnadu",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "875.24",
+          "date": "19.12.2026",
+          "waterLevel": "875.22",
           "grossStorage": "25.6",
-          "todayStorage": "20.54",
+          "todayStorage": "20.51",
           "storagePercentage": "73",
           "outflow": "0.59"
         }
@@ -219,13 +219,13 @@
       "redLevel": "97.4",
       "latitude": 10.8333,
       "longitude": 76.5833,
-      "remarks": "River sluice opened @2cm",
+      "remarks": "River sluice opened @ 2 cm",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "95.93",
+          "date": "19.12.2026",
+          "waterLevel": "95.91",
           "grossStorage": "70.83",
-          "todayStorage": "62.06",
+          "todayStorage": "61.95",
           "storagePercentage": "87",
           "outflow": "1.66"
         }
@@ -245,7 +245,7 @@
       "remarks": "",
       "data": [
         {
-          "date": "18.12.2026",
+          "date": "19.12.2026",
           "waterLevel": "151.12",
           "grossStorage": "11.33",
           "todayStorage": "2.35",
@@ -268,7 +268,7 @@
       "remarks": "",
       "data": [
         {
-          "date": "18.12.2026",
+          "date": "19.12.2026",
           "waterLevel": "196.40",
           "grossStorage": "18.4",
           "todayStorage": "5.55",
@@ -288,15 +288,15 @@
       "redLevel": "114.45",
       "latitude": 10.8283,
       "longitude": 76.6825,
-      "remarks": "Outflow for drinking water",
+      "remarks": "Outflow for drinking water & Power generation.",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "108.75",
+          "date": "19.12.2026",
+          "waterLevel": "108.71",
           "grossStorage": "226.00",
-          "todayStorage": "100.69",
+          "todayStorage": "100.11",
           "storagePercentage": "44",
-          "outflow": "11.58"
+          "outflow": "21.21"
         }
       ]
     },
@@ -314,11 +314,11 @@
       "remarks": "Outflow for drinking water",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "99.43",
+          "date": "19.12.2026",
+          "waterLevel": "99.31",
           "grossStorage": "50.91",
-          "todayStorage": "24.41",
-          "storagePercentage": "40",
+          "todayStorage": "24.09",
+          "storagePercentage": "39",
           "outflow": "2.99"
         }
       ]
@@ -337,7 +337,7 @@
       "remarks": "",
       "data": [
         {
-          "date": "18.12.2026",
+          "date": "19.12.2026",
           "waterLevel": "142.80",
           "grossStorage": "13.70",
           "todayStorage": "1.54",
@@ -360,12 +360,12 @@
       "remarks": "",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "74.72",
+          "date": "19.12.2026",
+          "waterLevel": "74.59",
           "grossStorage": "25.49",
-          "todayStorage": "14.92",
-          "storagePercentage": "58",
-          "outflow": "3.85"
+          "todayStorage": "14.58",
+          "storagePercentage": "57",
+          "outflow": "3.83"
         }
       ]
     },
@@ -380,15 +380,15 @@
       "redLevel": "",
       "latitude": 10.9667,
       "longitude": 76.6833,
-      "remarks": "1/19 shutters opened @5cm.",
+      "remarks": "1/19 shutters opened @ 5 cm.",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "182.00",
+          "date": "19.12.2026",
+          "waterLevel": "182.20",
           "grossStorage": "",
           "todayStorage": "",
           "storagePercentage": "",
-          "outflow": "6.42"
+          "outflow": "6.43"
         }
       ]
     },
@@ -406,7 +406,7 @@
       "remarks": "Outflow for drinking water.",
       "data": [
         {
-          "date": "18.12.2026",
+          "date": "19.12.2026",
           "waterLevel": "38.88",
           "grossStorage": "105.69",
           "todayStorage": "72.44",
@@ -426,15 +426,15 @@
       "redLevel": "762.00",
       "latitude": 11.6833,
       "longitude": 76.1167,
-      "remarks": "3/3 spillway shutters opened @10cm each, Outflow for drinking water",
+      "remarks": "3 w / a 3 t e s r pillway shutters opened @ 10 cm each, Outflow for drinking",
       "data": [
         {
-          "date": "18.12.2026",
+          "date": "19.12.2026",
           "waterLevel": "757.05",
           "grossStorage": "76.50",
           "todayStorage": "34.60",
           "storagePercentage": "42",
-          "outflow": "1.26"
+          "outflow": "1.27"
         }
       ]
     },
@@ -452,16 +452,16 @@
       "remarks": "",
       "data": [
         {
-          "date": "18.12.2026",
-          "waterLevel": "26.14",
+          "date": "19.12.2026",
+          "waterLevel": "26.22",
           "grossStorage": "49.08",
-          "todayStorage": "46.02",
-          "storagePercentage": "94",
+          "todayStorage": "46.66",
+          "storagePercentage": "95",
           "outflow": "0.00"
         }
       ]
     }
   ],
-  "sourceUrl": "https://sdma.kerala.gov.in/wp-content/uploads/2026/12/IRR-SITE-15.pdf",
-  "scraped_at": "2026-12-19T09:02:14.597514+05:30"
+  "sourceUrl": "https://sdma.kerala.gov.in/wp-content/uploads/2026/12/IRR-SITE-16.pdf",
+  "scraped_at": "2026-12-19T16:52:42.336897+05:30"
 }
